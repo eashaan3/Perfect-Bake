@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visit and order | Perfect Bake</title>
+<meta name="description" content="Address, phone, hours, map and cake enquiry for Perfect Bake, Sector 15, Faridabad.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="name" href="index.html">Perfect Bake</a><nav aria-label="Main"><a href="index.html">Home</a><a href="cakes.html">Cakes and menu</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Visit and order</a></nav></div></header>
+<main>
+
+<section class="wrap split">
+<div><h1 style="font-size:clamp(2.2rem,5vw,3.25rem)">Visit or call us</h1>
+<p class="status">Open 10 am to 10 pm</p>
+<dl><dt>Address</dt><dd>SCF 40, Main Market, Sector 15, Faridabad, Haryana</dd><dt>Phone</dt><dd><a href="tel:+919250922862">+91 92509 22862</a></dd><dt>Hours</dt><dd>10 am to 10 pm</dd></dl>
+<div class="actions"><a class="btn" href="tel:+919250922862">Call the shop</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Perfect+Bake,+SCF+40,+Main+Market,+Sector+15,+Faridabad">Get directions</a></div>
+<iframe title="Map showing Perfect Bake in Sector 15, Faridabad" loading="lazy" src="https://maps.google.com/maps?q=Perfect+Bake,+SCF+40,+Main+Market,+Sector+15,+Faridabad&amp;z=16&amp;output=embed"></iframe></div>
+<div id="enquire"><h2>Plan your cake order</h2><p style="margin-bottom:1.25rem">This writes your request for you. Nothing is sent or booked until you speak to the shop.</p>
+<form id="enquiry">
+<label>Your name<input name="name" required autocomplete="name" pattern=".*\S.*"></label>
+<label>Cake<select name="cake"><option>Pineapple cake</option><option>Choco Butter Scotch cake</option><option>Cassata cake</option><option>German Black Forest cake</option><option>Chocochip cake</option><option>Red velvet cake</option><option>Chocolate truffle cake</option><option>Custom cake</option></select></label>
+<label>Date needed<input type="date" name="date" required></label>
+<label>Message on the cake or other notes<textarea name="message" rows="3"></textarea></label>
+<button class="btn" type="submit">Write my request</button>
+</form>
+<div id="result" hidden aria-live="polite"><h3>Your request is ready</h3><pre id="msg"></pre><div class="actions" style="margin-top:.5rem"><button class="btn" type="button" id="copy">Copy text</button><a class="btn line" href="tel:+919250922862">Call to place it</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p><b>Perfect Bake</b><br>SCF 40, Main Market, Sector 15, Faridabad, Haryana<br>Open 10 am to 10 pm</p>
+<p><a href="tel:+919250922862">+91 92509 22862</a><br><a href="https://www.zomato.com/ncr/perfect-bake-sector-15-faridabad/order">Order on Zomato</a><br><a href="https://www.swiggy.com/restaurants/perfect-bake-scf-40-main-market-sector-15-faridabad-29134">Order on Swiggy</a></p>
+<p>Student project for IIM Bangalore, BBA DBE.<br>Prices and details may change; please call to confirm.</p>
+</div></footer>
+<script src="assets/main.js"></script>
+</body>
+</html>
